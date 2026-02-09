@@ -1,0 +1,128 @@
+/* Configuracion general */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+    text-align: center;
+}
+
+/* Estructura semantica */
+header {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Marcador */
+.contenedor-equipos {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.equipo {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 48%;
+    background-color: #fff;
+    border-radius: 4px;
+}
+
+.nombre {
+    margin-top: 0;
+}
+
+.puntos {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* Feedback visual - Lider */
+.lider {
+    background-color: #e6fffa;
+    border: 2px solid #00b894;
+    color: #006b5f;
+}
+
+/* Botones */
+button {
+    cursor: pointer;
+    padding: 5px 10px;
+    margin: 3px;
+}
+
+#reset {
+    width: 100%;
+    padding: 10px;
+    background-color: #dfe6e9;
+    border: 1px solid #b2bec3;
+    margin-top: 15px;
+}
+
+/* Feedback visual - Mensajes */
+.error {
+    background-color: #ffcccc;
+    color: #cc0000;
+    padding: 10px;
+    border: 1px solid #ff9999;
+    margin-top: 10px;
+}
+
+.ok {
+    background-color: #ccffcc;
+    color: #006600;
+    padding: 10px;
+    border: 1px solid #99ff99;
+    margin-top: 10px;
+}
+
+.input-error {
+    border: 2px solid red;
+}
+
+.input-ok {
+    border: 2px solid green;
+}
+
+/* Listas */
+ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+li {
+    border-bottom: 1px solid #eee;
+    padding: 8px 5px;
+    display: flex;
+    justify-content: space-between;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de partido</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Gestor de Partido Amistoso</h1>
+    </header>
+
+    <main>
+        <section>
+            <form id="formulario">
+                <input type="text" id="input1" placeholder="Equipo Local">
+                <input type="text" id="input2" placeholder="Equipo Visitante">
+                <button type="submit">Guardar nombres</button>
+                <p id="msg-equipos" aria-live="polite"></p>
+            </form>
+
+            <div class="contenedor-equipos">
+                <div class="equipo" id="equipo1">
+                    <h2 class="nombre">Local</h2>
+                    <p class="puntos" id="puntos1">0</p>
+                    <div class="botones-puntos">
+                        <button data-equipo="1" data-suma="1">+1</button>
+                        <button data-equipo="1" data-suma="2">+2</button>
+                        <button data-equipo="1" data-suma="3">+3</button>
+                    </div>
+                </div>
+
+                <div class="equipo" id="equipo2">
+                    <h2 class="nombre">Visitante</h2>
+                    <p class="puntos" id="puntos2">0</p>
+                    <div class="botones-puntos">
+                        <button data-equipo="2" data-suma="1">+1</button>
+                        <button data-equipo="2" data-suma="2">+2</button>
+                        <button data-equipo="2" data-suma="3">+3</button>
+                    </div>
+                </div>
+            </div>
+
+            <button id="reset" class="btn-reset">Resetear Partido</button>
+            
+            <h3>Historial</h3>
+            <ul id="lista-historial"></ul>
+        </section>
+
+        <section class="seccion-jugadores">
+            <h2>Lista de Jugadores</h2>
+            <div class="fila">
+                <label for="jugador">Nombre:</label>
+                <input type="text" id="jugador" placeholder="Ej: Alex">
+                <button id="btnAñadir">Añadir</button>
+            </div>
+
+            <div id="mensajes" aria-live="polite"></div>
+
+            <h3>Convocados:</h3>
+            <ul id="listaJugadores"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>RA3 - Gestor de partido</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
